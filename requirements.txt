@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+yfinance
+openpyxl
+XlsxWriter
+python-docx
+pillow
+mplfinance
+mpmath
+statsmodels
